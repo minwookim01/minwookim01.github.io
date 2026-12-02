@@ -3,85 +3,105 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Publications by Minwoo Kim in computer vision, multimodal perception, and robotics.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Minwoo Kim is an undergraduate researcher in computer vision and robotics at Kookmin University.">
   <title>Publications | Minwoo Kim</title>
-  <script>
-    (() => {
-      const saved = localStorage.getItem('theme');
-      const preferred = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      document.documentElement.dataset.theme = saved || preferred;
-    })();
-  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stylesheet.css">
-  <style>
-    .site-name { margin-right: auto; white-space: nowrap; font-size: 20px; font-weight: 300; }
-    .site-name strong { font-weight: 700; }
-    .publications-title { margin: 0 0 8px; font-size: 36px; font-weight: 300; line-height: 1.2; }
-    @media (max-width: 575px) {
-      .publications-nav { gap: 10px; }
-      .site-name { font-size: 16px; }
-      .publications-title { font-size: 32px; }
-    }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;family=Roboto+Slab:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="stylesheet.css?v=20261202-template">
+  <script>
+    (() => {
+      const preferred = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      try { document.documentElement.dataset.theme = localStorage.getItem('theme') || preferred; }
+      catch { document.documentElement.dataset.theme = preferred; }
+    })();
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header>
-    <nav aria-label="Primary navigation" class="publications-nav">
-      <span class="site-name"><strong>Minwoo</strong> (Ethan) Kim</span>
-      <a href="index.html">about</a>
-      <a href="cv.pdf">cv</a>
-      <a class="active" href="publications.html" aria-current="page">publications</a>
-      <button id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Change theme">
-        <span class="theme-icon" aria-hidden="true"></span>
-      </button>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section id="publications">
-      <div class="section-title"><h1 class="publications-title">publications</h1><a href="https://scholar.google.com/citations?user=IVW0EVEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a></div>
-      <div class="publication-list">
-        <article class="publication">
-          <span class="tag">AAAI 2027</span>
-          <div class="pub-body">
-            <h3>ContrastCoop: Cross-Agent Contrastive Alignment for Sparse Query Cooperative Perception</h3>
-            <p class="authors"><strong>Minwoo Kim</strong>, Sang Min Yoon</p>
-            <p class="venue"><em>The Forty-First AAAI Conference on Artificial Intelligence (AAAI)</em>, 2027</p>
-          </div>
-        </article>
-        <article class="publication"><span class="tag">Preprint</span><div class="pub-body"><h3>FRESHLATENT: Channel-Aware Latent Adaptation for Resource-Constrained Embodied VLM Perception</h3><p class="authors">Rajat Bhattacharjya, <strong>Minwoo Kim</strong>, Arnab Sarkar, Tamoghno Das, Sing-Yao Wu, Eli Bozorgzadeh, Marco Levorato, Nikil Dutt</p><p class="venue"><em>arXiv preprint</em>, September 2026</p><div class="pub-links"><a href="https://arxiv.org/abs/2609.30629" target="_blank" rel="noopener noreferrer">Paper</a></div></div></article>
-        <article class="publication"><span class="tag">Preprint</span><div class="pub-body"><h3>FloodReasonBench: Benchmarking VLM Reasoning Segmentation for Embodied Flood Response at the Edge</h3><p class="authors">Rajat Bhattacharjya, Yoomee Jung, <strong>Minwoo Kim</strong>, Sing-Yao Wu, Eli Bozorgzadeh, Nalini Venkatasubramanian, Nikil Dutt</p><p class="venue"><em>arXiv preprint</em>, August 2026</p><div class="pub-links"><a href="https://arxiv.org/abs/2608.15410" target="_blank" rel="noopener noreferrer">Paper</a></div></div></article>
-        <article class="publication">
-          <span class="tag">ICML 2026</span>
-          <div class="pub-body"><h3>Memory as Dynamics: Learning Reliability-Guided Predictive Models for Online Video Perception</h3><p class="authors"><strong>Minwoo Kim</strong>, Sangmin Yoon</p><p class="venue"><em>Proceedings of the 43rd International Conference on Machine Learning (ICML)</em>, 2026</p><div class="pub-links"><a href="https://openreview.net/pdf?id=DiIUn7KZ2k" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/minwookim01/memory-as-dynamics" target="_blank" rel="noopener noreferrer">Code</a></div></div>
-        </article>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="index.html">Minwoo Kim</a>
+      <div class="site-nav__links">
+        <a href="index.html">about</a>
+        <a href="publications.html" class="is-active" aria-current="page">publications</a>
+        <a href="teaching.html">teaching</a>
+        <a href="cv.pdf">cv</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
       </div>
-    </section>
-
+    </div>
+  </nav>
+  <main class="page" id="main">
+    <h1 class="page__title">publications</h1>
+    <p class="page__subtitle">See also my <a href="https://scholar.google.com/citations?user=IVW0EVEAAAAJ&amp;hl=en">Google Scholar</a> profile.</p>
+    <div class="pub-list">
+      <article class="pub" id="contrastcoop">
+        <div class="pub__thumb">
+          <div class="pub__placeholder" aria-hidden="true"></div>
+          <span class="pub__badge">AAAI 2027</span>
+        </div>
+        <div class="pub__body">
+          <h2 class="pub__title">ContrastCoop: Cross-Agent Contrastive Alignment for Sparse Query Cooperative Perception</h2>
+          <p class="pub__authors"><strong>Minwoo Kim</strong>, Sang Min Yoon</p>
+          <p class="pub__venue">The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027</p>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="pub__thumb">
+          <div class="pub__placeholder" aria-hidden="true"></div>
+          <span class="pub__badge">Preprint</span>
+        </div>
+        <div class="pub__body">
+          <h2 class="pub__title">FRESHLATENT: Channel-Aware Latent Adaptation for Resource-Constrained Embodied VLM Perception</h2>
+          <p class="pub__authors">Rajat Bhattacharjya, <strong>Minwoo Kim</strong>, Arnab Sarkar, Tamoghno Das, Sing-Yao Wu, Eli Bozorgzadeh, Marco Levorato, Nikil Dutt</p>
+          <p class="pub__venue">arXiv preprint, September 2026</p>
+          <div class="pub__links"><a href="https://arxiv.org/abs/2609.30629" target="_blank" rel="noopener noreferrer">arXiv</a></div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="pub__thumb">
+          <div class="pub__placeholder" aria-hidden="true"></div>
+          <span class="pub__badge">Preprint</span>
+        </div>
+        <div class="pub__body">
+          <h2 class="pub__title">FloodReasonBench: Benchmarking VLM Reasoning Segmentation for Embodied Flood Response at the Edge</h2>
+          <p class="pub__authors">Rajat Bhattacharjya, Yoomee Jung, <strong>Minwoo Kim</strong>, Sing-Yao Wu, Eli Bozorgzadeh, Nalini Venkatasubramanian, Nikil Dutt</p>
+          <p class="pub__venue">arXiv preprint, August 2026</p>
+          <div class="pub__links"><a href="https://arxiv.org/abs/2608.15410" target="_blank" rel="noopener noreferrer">arXiv</a></div>
+        </div>
+      </article>
+      <article class="pub">
+        <div class="pub__thumb">
+          <a href="image/memoryasdynamics.png" aria-label="Open the ICML figure at full size"><img width="1472" height="776" src="image/memoryasdynamics.png" alt="Memory as Dynamics model architecture" loading="lazy"></a>
+          <span class="pub__badge">ICML 2026</span>
+        </div>
+        <div class="pub__body">
+          <h2 class="pub__title">Memory as Dynamics: Learning Reliability-Guided Predictive Models for Online Video Perception</h2>
+          <p class="pub__authors"><strong>Minwoo Kim</strong>, Sang Min Yoon</p>
+          <p class="pub__venue">Proceedings of the 43rd International Conference on Machine Learning (ICML), 2026</p>
+          <div class="pub__links"><a href="https://openreview.net/pdf?id=DiIUn7KZ2k" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/minwookim01/memory-as-dynamics" target="_blank" rel="noopener noreferrer">Code</a></div>
+        </div>
+      </article>
+    </div>
   </main>
-
-  <footer><p>© Copyright 2026 Minwoo Kim. Last updated: December 1, 2026.</p></footer>
+  <footer class="site-footer">
+    <div class="site-footer__inner"><span>© 2026 Minwoo Kim</span><span>Hosted on <a href="https://pages.github.com/">GitHub Pages</a>.</span></div>
+  </footer>
   <script>
     const root = document.documentElement;
-    const toggle = document.querySelector('#theme-toggle');
-    const themeMeta = document.querySelector('meta[name="theme-color"]');
-    function updateThemeButton() {
+    const toggle = document.querySelector('.theme-toggle');
+    function syncTheme() {
       const dark = root.dataset.theme === 'dark';
-      toggle.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
-      toggle.setAttribute('aria-pressed', String(dark));
-      themeMeta.setAttribute('content', dark ? '#0b1220' : '#ffffff');
+      toggle.querySelector('i').className = dark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+      toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
     }
     toggle.addEventListener('click', () => {
       root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-      localStorage.setItem('theme', root.dataset.theme);
-      updateThemeButton();
+      try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+      syncTheme();
     });
-    updateThemeButton();
+    syncTheme();
   </script>
 </body>
 </html>
