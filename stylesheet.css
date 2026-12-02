@@ -381,7 +381,10 @@ img { max-width: 100%; }
 .social-links a { border-bottom: 0; }
 .social-links a:hover { color: #174bb8; text-decoration: underline; text-underline-offset: 2px; }
 [data-theme="dark"] .social-links a:hover { color: #aecbff; }
-.about-body { display: flow-root; }
+.about-body {
+  display: flow-root;
+  margin-top: 1rem;
+}
 .pub__thumb img { display: block; }
 .pub__thumb a { width: 100%; border-bottom: 0; }
 .pub__placeholder {
