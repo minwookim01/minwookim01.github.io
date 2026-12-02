@@ -15,8 +15,8 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stylesheet.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Roboto+Slab:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet.css?v=20261202b">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -26,7 +26,7 @@
       <a href="index.html" aria-current="page">about</a>
       <a href="publications.html">publications</a>
       <a href="index.html#teaching">teaching</a>
-      <a href="cv.pdf">cv</a>
+      <span class="nav-unavailable" aria-label="CV unavailable" title="CV PDF unavailable">cv</span>
       <button id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Change theme">
         <span class="theme-icon" aria-hidden="true"></span>
       </button>
@@ -35,24 +35,27 @@
 
   <main id="main">
     <section class="about" id="about" aria-labelledby="about-title">
-      <div class="intro">
-        <p class="affiliation">Undergraduate Researcher · Kookmin University</p>
-        <h1 id="about-title">Minwoo (Ethan) Kim</h1>
-        <p>I am a senior in the School of Software at <a href="https://english.kookmin.ac.kr/">Kookmin University</a> and an undergraduate researcher in the HCI Lab, advised by <a href="https://aisw.cs.kookmin.ac.kr/faculty/sangmin-yoon/">Prof. Sang Min Yoon</a>. In 2026, I was a visiting undergraduate researcher at UC Irvine through the KMU–UCI GREAT Program, where I worked with <a href="https://www.faculty.uci.edu/profile/?facultyId=2367">Prof. Nikil Dutt</a>.</p>
-        <p><strong>I study how robots can predict changes in their surroundings and decide when to trust those predictions.</strong> My work spans visual tracking through occlusion, cooperative 3D perception across vehicles, and efficient vision-language inference for resource-constrained robots. I want to use predictive perception to help robots decide where to look next and when to revise their plans.</p>
+      <h1 id="about-title">Minwoo (Ethan) Kim</h1>
+      <p class="affiliation">Undergraduate Researcher, School of Software, Kookmin University</p>
+      <aside class="profile" aria-label="Profile links">
+        <!-- Add an img element with the portrait here when the photo is ready. -->
+        <div class="portrait-frame" aria-hidden="true"></div>
         <div class="social-links">
-          <a href="mailto:minwoogood12@kookmin.ac.kr">Email</a>
           <a href="https://scholar.google.com/citations?user=IVW0EVEAAAAJ&amp;hl=en">Google Scholar</a>
           <a href="https://github.com/minwookim01">GitHub</a>
           <a href="https://www.linkedin.com/in/minwoogood12/">LinkedIn</a>
         </div>
+      </aside>
+      <div class="intro">
+        <p>I am a senior in the School of Software at <a href="https://english.kookmin.ac.kr/">Kookmin University</a> and an undergraduate researcher in the HCI Lab, advised by <a href="https://aisw.cs.kookmin.ac.kr/faculty/sangmin-yoon/">Prof. Sang Min Yoon</a>. In 2026, I was a visiting undergraduate researcher at UC Irvine through the KMU–UCI GREAT Program, where I worked with <a href="https://www.faculty.uci.edu/profile/?facultyId=2367">Prof. Nikil Dutt</a>.</p>
+        <p><strong>I study how robots can predict changes in their surroundings and decide when to trust those predictions.</strong> My work spans visual tracking through occlusion, cooperative 3D perception across vehicles, and efficient vision-language inference for resource-constrained robots.</p>
+        <p>I want to use predictive perception to help robots decide where to look next and when to revise their plans as new observations arrive.</p>
+        <p class="contact-line"><a href="mailto:minwoogood12@kookmin.ac.kr">minwoogood12@kookmin.ac.kr</a></p>
       </div>
-      <!-- Add the portrait as an img inside this frame when it is ready. -->
-      <div class="portrait-frame" aria-hidden="true"></div>
     </section>
 
     <section id="news">
-      <h2>News</h2>
+      <h2>news</h2>
       <div class="news-list">
         <article><time datetime="2026-12">Dec 2026</time><p>Our paper <a href="#contrastcoop">ContrastCoop</a> on cooperative 3D perception was accepted to <strong>AAAI 2027</strong>.</p></article>
         <article><time datetime="2026-05">May 2026</time><p>My first-author paper <a href="https://openreview.net/pdf?id=DiIUn7KZ2k" target="_blank" rel="noopener noreferrer">Memory as Dynamics</a> was accepted to <strong>ICML 2026</strong>.</p></article>
@@ -62,43 +65,102 @@
     </section>
 
     <section id="publications">
-      <div class="section-title"><h2>Selected publications</h2><a href="https://scholar.google.com/citations?user=IVW0EVEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></div>
+      <h2>selected publications</h2>
       <div class="publication-list">
         <article class="publication" id="contrastcoop">
-          <div class="paper-figure" aria-hidden="true"></div>
-          <div class="pub-body">
+          <div class="paper-media">
+            <div class="paper-figure" aria-hidden="true"></div>
             <span class="tag">AAAI 2027</span>
+          </div>
+          <div class="pub-body">
             <h3>ContrastCoop: Cross-Agent Contrastive Alignment for Sparse Query Cooperative Perception</h3>
             <p class="authors"><strong>Minwoo Kim</strong>, Sang Min Yoon</p>
             <p class="venue"><em>The Forty-First AAAI Conference on Artificial Intelligence (AAAI)</em>, 2027</p>
           </div>
         </article>
         <article class="publication">
-          <div class="paper-figure" aria-hidden="true"></div>
-          <div class="pub-body">
+          <div class="paper-media">
+            <div class="paper-figure" aria-hidden="true"></div>
             <span class="tag">Preprint</span>
-            <h3>FreshLatent: Channel-Aware Latent Adaptation for Resource-Constrained Embodied VLM Perception</h3><p class="authors">Rajat Bhattacharjya, <strong>Minwoo Kim</strong>, Arnab Sarkar, Tamoghno Das, Sing-Yao Wu, Eli Bozorgzadeh, Marco Levorato, Nikil Dutt</p><p class="venue"><em>arXiv preprint</em>, September 2026</p><div class="pub-links"><a href="https://arxiv.org/abs/2609.30629" target="_blank" rel="noopener noreferrer">Paper</a></div>
+          </div>
+          <div class="pub-body">
+            <h3>FreshLatent: Channel-Aware Latent Adaptation for Resource-Constrained Embodied VLM Perception</h3>
+            <p class="authors">Rajat Bhattacharjya, <strong>Minwoo Kim</strong>, Arnab Sarkar, Tamoghno Das, Sing-Yao Wu, Eli Bozorgzadeh, Marco Levorato, Nikil Dutt</p>
+            <p class="venue"><em>arXiv preprint</em>, September 2026</p>
+            <div class="pub-links"><a href="https://arxiv.org/abs/2609.30629" target="_blank" rel="noopener noreferrer">Paper</a></div>
           </div>
         </article>
         <article class="publication">
-          <div class="paper-figure" aria-hidden="true"></div>
-          <div class="pub-body">
+          <div class="paper-media">
+            <div class="paper-figure" aria-hidden="true"></div>
             <span class="tag">Preprint</span>
-            <h3>FloodReasonBench: Benchmarking VLM Reasoning Segmentation for Embodied Flood Response at the Edge</h3><p class="authors">Rajat Bhattacharjya, Yoomee Jung, <strong>Minwoo Kim</strong>, Sing-Yao Wu, Eli Bozorgzadeh, Nalini Venkatasubramanian, Nikil Dutt</p><p class="venue"><em>arXiv preprint</em>, August 2026</p><div class="pub-links"><a href="https://arxiv.org/abs/2608.15410" target="_blank" rel="noopener noreferrer">Paper</a></div>
+          </div>
+          <div class="pub-body">
+            <h3>FloodReasonBench: Benchmarking VLM Reasoning Segmentation for Embodied Flood Response at the Edge</h3>
+            <p class="authors">Rajat Bhattacharjya, Yoomee Jung, <strong>Minwoo Kim</strong>, Sing-Yao Wu, Eli Bozorgzadeh, Nalini Venkatasubramanian, Nikil Dutt</p>
+            <p class="venue"><em>arXiv preprint</em>, August 2026</p>
+            <div class="pub-links"><a href="https://arxiv.org/abs/2608.15410" target="_blank" rel="noopener noreferrer">Paper</a></div>
           </div>
         </article>
         <article class="publication">
-          <a class="paper-figure" href="image/memoryasdynamics.png" aria-label="Open the Memory as Dynamics figure at full size">
-            <img src="image/memoryasdynamics.png" width="1472" height="776" loading="lazy" alt="Memory as Dynamics architecture showing predictive memory and reliability-guided fusion">
-          </a>
-          <div class="pub-body">
+          <div class="paper-media">
+            <a class="paper-figure" href="image/memoryasdynamics.png" aria-label="Open the Memory as Dynamics figure at full size">
+              <img src="image/memoryasdynamics.png" width="1472" height="776" loading="lazy" alt="Memory as Dynamics architecture showing predictive memory and reliability-guided fusion">
+            </a>
             <span class="tag">ICML 2026</span>
-            <h3>Memory as Dynamics: Learning Reliability-Guided Predictive Models for Online Video Perception</h3><p class="authors"><strong>Minwoo Kim</strong>, Sang Min Yoon</p><p class="venue"><em>Proceedings of the 43rd International Conference on Machine Learning (ICML)</em>, 2026</p><div class="pub-links"><a href="https://openreview.net/pdf?id=DiIUn7KZ2k" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/minwookim01/memory-as-dynamics" target="_blank" rel="noopener noreferrer">Code</a></div>
           </div>
+          <div class="pub-body">
+            <h3>Memory as Dynamics: Learning Reliability-Guided Predictive Models for Online Video Perception</h3>
+            <p class="authors"><strong>Minwoo Kim</strong>, Sang Min Yoon</p>
+            <p class="venue"><em>Proceedings of the 43rd International Conference on Machine Learning (ICML)</em>, 2026</p>
+            <div class="pub-links"><a href="https://openreview.net/pdf?id=DiIUn7KZ2k" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/minwookim01/memory-as-dynamics" target="_blank" rel="noopener noreferrer">Code</a></div>
+          </div>
+        </article>
+      </div>
+      <p class="all-publications"><a href="publications.html">See all publications</a></p>
+    </section>
+
+    <section id="education">
+      <h2>education</h2>
+      <div class="entry-list">
+        <article>
+          <span class="entry-date">2021 – present</span>
+          <p><strong>B.E. in Software</strong><span class="entry-detail">Kookmin University · Expected February 2027</span></p>
         </article>
       </div>
     </section>
 
+    <section id="experience">
+      <h2>research experience</h2>
+      <div class="entry-list">
+        <article>
+          <span class="entry-date">Apr – Oct 2026</span>
+          <p><strong>Visiting Undergraduate Researcher</strong><span class="entry-detail">Dutt Research Group, UC Irvine</span></p>
+        </article>
+        <article>
+          <span class="entry-date">Jun 2025 – present</span>
+          <p><strong>Undergraduate Researcher</strong><span class="entry-detail">HCI Lab, Kookmin University</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <h2>teaching</h2>
+      <div class="entry-list">
+        <article>
+          <span class="entry-date">Spring 2026</span>
+          <p><strong>AI Programming</strong><span class="entry-detail">Undergraduate Teaching Assistant, Kookmin University</span></p>
+        </article>
+        <article>
+          <span class="entry-date">Fall 2025</span>
+          <p><strong>Computer Vision and Deep Learning Seminar</strong><span class="entry-detail">Seminar Leader, Kookmin University HCI Lab</span></p>
+        </article>
+        <article>
+          <span class="entry-date">Spring 2025</span>
+          <p><strong>Computer Programming</strong><span class="entry-detail">Undergraduate Teaching Assistant, Kookmin University</span></p>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer><p>© Copyright 2026 Minwoo Kim. Last updated: December 2, 2026.</p></footer>
@@ -110,7 +172,7 @@
       const dark = root.dataset.theme === 'dark';
       toggle.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
       toggle.setAttribute('aria-pressed', String(dark));
-      themeMeta.setAttribute('content', dark ? '#0b1220' : '#ffffff');
+      themeMeta.setAttribute('content', dark ? '#15191e' : '#ffffff');
     }
     toggle.addEventListener('click', () => {
       root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
