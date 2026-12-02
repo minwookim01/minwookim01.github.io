@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Minwoo Kim is an undergraduate researcher in computer vision and robotics at Kookmin University.">
+  <title>Teaching | Minwoo Kim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;family=Roboto+Slab:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="stylesheet.css?v=20261202-template">
+  <script>
+    (() => {
+      const preferred = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      try { document.documentElement.dataset.theme = localStorage.getItem('theme') || preferred; }
+      catch { document.documentElement.dataset.theme = preferred; }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="index.html">Minwoo Kim</a>
+      <div class="site-nav__links">
+        <a href="index.html">about</a>
+        <a href="publications.html">publications</a>
+        <a href="teaching.html" class="is-active" aria-current="page">teaching</a>
+        <a href="cv.pdf">cv</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </nav>
+  <main class="page" id="main">
+    <h1 class="page__title">teaching</h1>
+    <p class="page__subtitle">Courses I have helped teach and seminars I have led.</p>
+    <h2>teaching assistant</h2>
+    <ul class="entry-list">
+      <li>
+        <span class="entry__when">Spring 2026</span>
+        <p class="entry__what"><strong>AI Programming</strong><span class="entry__meta">Kookmin University</span></p>
+      </li>
+      <li>
+        <span class="entry__when">Spring 2025</span>
+        <p class="entry__what"><strong>Computer Programming</strong><span class="entry__meta">Kookmin University</span></p>
+      </li>
+    </ul>
+    <h2>seminars</h2>
+    <ul class="entry-list">
+      <li>
+        <span class="entry__when">Fall 2025</span>
+        <p class="entry__what"><strong>Undergraduate Seminar on Computer Vision and Deep Learning</strong><span class="entry__meta">Seminar Leader, HCI Lab, Kookmin University</span></p>
+      </li>
+    </ul>
+    <h2>academic service</h2>
+    <p>Reviewer for the following conference:</p>
+    <ul class="tag-row"><li>ICASSP 2027</li></ul>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer__inner"><span>© 2026 Minwoo Kim</span><span>Hosted on <a href="https://pages.github.com/">GitHub Pages</a>.</span></div>
+  </footer>
+  <script>
+    const root = document.documentElement;
+    const toggle = document.querySelector('.theme-toggle');
+    function syncTheme() {
+      const dark = root.dataset.theme === 'dark';
+      toggle.querySelector('i').className = dark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+      toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    }
+    toggle.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+      syncTheme();
+    });
+    syncTheme();
+  </script>
+</body>
+</html>
