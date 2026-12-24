@@ -1,0 +1,202 @@
+% -----------------------------------------------------------------------------
+% Curriculum Vitae - Minwoo Kim
+% Reconstructed from the supplied LaTeX template and published cv.pdf.
+% Compile with pdfLaTeX. The existing website PDF is not modified by this file.
+% -----------------------------------------------------------------------------
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{graphicx}
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{linkteal}{HTML}{4A96A5}
+\definecolor{titleblue}{HTML}{14207A}
+\newcommand{\papertitle}[2]{\href{#1}{\textcolor{titleblue}{\textit{#2}}}}
+\hypersetup{
+  colorlinks=false,
+  pdfborder={0 0 0},
+  pdftitle={Minwoo Kim - Curriculum Vitae},
+  pdfauthor={Minwoo Kim}
+}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+
+\titleformat{\section}
+  {\normalfont\bfseries}
+  {}{0pt}{\MakeUppercase}
+  [\vspace{2pt}\titlerule]
+\titlespacing*{\section}{0pt}{13pt}{7pt}
+
+\newcommand{\cvsubheading}[1]{%
+  {\bfseries #1}\par\vspace{6pt}%
+}
+\newcommand{\experienceentry}[5]{%
+  \hspace*{0.25in}%
+  \begin{minipage}{\dimexpr\textwidth-0.25in\relax}
+    \begin{tabularx}{\textwidth}{@{}Xr@{}}
+      \textbf{#1} & #2 \\
+      #3 & #4
+    \end{tabularx}
+    #5
+  \end{minipage}\par
+}
+\newcommand{\eduentry}[4]{%
+  {\leftskip=1em\noindent
+   \textbf{#1} \textbar\ #2\hfill\textit{#3}\par
+   #4\par}
+  \vspace{6pt}}
+\newcommand{\cventry}[3]{%
+  {\leftskip=1em\noindent
+   \textbf{#1}\hfill\textit{#2}\par
+   #3\par}
+  \vspace{7pt}}
+
+\begin{document}
+
+% ================================ HEADER =====================================
+\begin{center}
+  {\Huge\bfseries Minwoo (Ethan) Kim}\par
+  \vspace{12pt}
+  {\normalfont
+  \resizebox{\textwidth}{!}{%
+    \faEnvelope\ \href{mailto:minwoogood12@kookmin.ac.kr}{\textcolor[HTML]{000080}{minwoogood12@kookmin.ac.kr}}%
+    \hspace{5pt}\textbar\hspace{5pt}%
+    \faLinkedin\ \href{https://www.linkedin.com/in/minwoogood12/}{\textcolor[HTML]{000080}{minwoogood12}}%
+    \hspace{5pt}\textbar\hspace{5pt}%
+    \faGithub\ \href{https://github.com/minwookim01}{\textcolor[HTML]{000080}{minwookim01}}%
+    \hspace{5pt}\textbar\hspace{5pt}%
+    \faGlobe\ \href{https://minwookim01.github.io/}{\textcolor[HTML]{000080}{minwookim01.github.io}}%
+  }}
+\end{center}
+\vspace{-5pt}
+
+% =========================== RESEARCH INTERESTS ===============================
+\section*{Research Interests}
+\hspace*{0.25in}Computer Vision, Robotics, Embodied AI, Predictive Perception, Autonomous Systems
+
+% =============================== EDUCATION ===================================
+\section*{Education}
+\eduentry
+  {Kookmin University}
+  {Bachelor of Engineering in Software}
+  {Mar. 2021 -- Feb. 2027 (Expected)}
+  {School of Software, College of Computer Science}
+
+% ============================== PUBLICATIONS =================================
+\section*{Publications}
+
+\cvsubheading{Conference Papers}
+\begin{enumerate}[
+  leftmargin=0.58in, labelsep=0.10in, itemsep=8pt,
+  topsep=1pt, parsep=0pt, partopsep=0pt
+]
+  \item \textit{ContrastCoop: Cross-Agent Contrastive Alignment for Sparse Query Cooperative Perception}\\
+    \textbf{Minwoo Kim}, Sang Min Yoon\\
+    The Forty-First AAAI Conference on Artificial Intelligence (\textbf{AAAI 2027}), accepted
+    % Edit the above line to add the Oral presentation designation.
+
+  \item \papertitle{https://openreview.net/pdf?id=DiIUn7KZ2k}{Memory as Dynamics: Learning Reliability-Guided Predictive Models for Online Video Perception}\\
+    \textbf{Minwoo Kim}, Sang Min Yoon\\
+    The Forty-Third International Conference on Machine Learning (\textbf{ICML 2026})
+\end{enumerate}
+
+\vspace{4pt}
+\cvsubheading{Preprints}
+\begin{enumerate}[
+  leftmargin=0.58in, labelsep=0.10in, itemsep=8pt,
+  topsep=1pt, parsep=0pt, partopsep=0pt
+]
+  \item \papertitle{https://arxiv.org/abs/2609.30629}{FreshLatent: Channel-Aware Latent Adaptation for Resource-Constrained Embodied VLM Perception}\\
+    Rajat Bhattacharjya, \textbf{Minwoo Kim}, Arnab Sarkar, Tamoghno Das, Sing-Yao Wu, Eli Bozorgzadeh, Marco Levorato, Nikil Dutt\\
+    arXiv:2609.30629, September 2026
+
+  \item \papertitle{https://arxiv.org/abs/2608.15410}{FloodReasonBench: Benchmarking VLM Reasoning Segmentation for Embodied Flood Response at the Edge}\\
+    Rajat Bhattacharjya, Yoomee Jung, \textbf{Minwoo Kim}, Sing-Yao Wu, Eli Bozorgzadeh, Nalini Venkatasubramanian, Nikil Dutt\\
+    arXiv:2608.15410, August 2026
+\end{enumerate}
+
+% =========================== RESEARCH EXPERIENCE =============================
+\section*{Research Experience}
+\experienceentry
+  {Dutt Research Group, UC Irvine}
+  {Apr. 2026 -- Oct. 2026}
+  {Visiting Undergraduate Researcher}
+  {KMU--UCI Summer GREAT Program}
+  {Advisor: Prof. Nikil Dutt}
+
+\begin{itemize}[
+  leftmargin=0.58in,
+  label=\raisebox{0.15ex}{\tiny$\bullet$},
+  itemsep=2pt, topsep=4pt, parsep=0pt
+]
+  \item Designed semantic feature compression and adaptive transmission methods that enable reliable vision-language reasoning under dynamic network conditions.
+  \item Explored resource-efficient embodied vision-language systems for drone-to-cloud perception under wireless communication and edge-computing constraints.
+\end{itemize}
+
+% Match the page break of the published CV.
+\newpage
+\experienceentry
+  {HCI Lab, Kookmin University}
+  {Jun. 2025 -- Present}
+  {Undergraduate Researcher}
+  {}
+  {Advisor: Prof. Sang Min Yoon}
+
+\begin{itemize}[
+  leftmargin=0.58in,
+  label=\raisebox{0.15ex}{\tiny$\bullet$},
+  itemsep=2pt, topsep=4pt, parsep=0pt
+]
+  \item Developed cooperative 3D perception methods for autonomous driving, focusing on robust cross-agent fusion under sparse communication and localization errors.
+  \item Investigated reliable online video perception, with an emphasis on segmentation and visual tracking under occlusion and temporal uncertainty.
+\end{itemize}
+
+% ================================ HONORS ======================================
+\section*{Honors and Awards}
+\cventry{Gold Award, Interdisciplinary Capstone Design Exhibition, Kookmin University}{May 2026}
+  {Awarded by the College of Computer Science at the 2026 graduation project exhibition.}
+
+\cventry{Scholarship, National Program for Excellence in SW, MSIT \& IITP, Korea}{Fall 2025, Spring 2026}
+  {Government-funded scholarship under Korea's SW-Centered University initiative,\\
+   awarded in two consecutive semesters.}
+
+\cventry{University Innovation Support Project Scholarship, Ministry of Education, Korea}{Fall 2025}
+  {Government-funded scholarship under the national University Innovation Support Project.}
+
+\cventry{Software Specialization Scholarship, Kookmin University}{Spring 2026}
+  {Awarded to students in the School of Software.}
+
+% ============================ TEACHING EXPERIENCE =============================
+\section*{Teaching Experience}
+\cventry{AI Programming \normalfont(Applied Machine Learning and Deep Learning)}{Spring 2026}
+  {Undergraduate Teaching Assistant, Kookmin University}
+
+\cventry{Undergraduate Seminar on Computer Vision and Deep Learning}{Fall 2025}
+  {Seminar Leader, HCI Lab, Kookmin University (Advisor: Prof. Sang Min Yoon)}
+
+\cventry{Computer Programming \normalfont(Introduction to Programming in Python)}{Spring 2025}
+  {Undergraduate Teaching Assistant, Kookmin University}
+
+% ================================== SERVICE ===================================
+\section*{Academic Service}
+\cvsubheading{Reviewer}
+{\leftskip=1em\noindent
+  ICASSP\hfill 2027\par}
+
+% ============================ TECHNICAL SKILLS ================================
+\section*{Technical Skills}
+{\leftskip=1em\noindent
+  \textbf{Programming:} Python, C++, C\par\vspace{2pt}
+  \textbf{Frameworks:} PyTorch, OpenCV, NVIDIA Jetson\par\vspace{2pt}
+  \textbf{Tools:} Linux, Git, Docker\par\vspace{2pt}
+  \textbf{Languages:} Korean (Native), English\par}
+
+\end{document}
